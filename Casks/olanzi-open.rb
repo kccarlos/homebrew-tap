@@ -1,6 +1,6 @@
 cask "olanzi-open" do
-  version "0.1.2"
-  sha256 "850680d8647e808df1c6a842fd80e4f947981e27333ec0a9cac4e3fae89ad12d"
+  version "0.1.3"
+  sha256 "0bba1071d8a94432ca2562d94e429a9f247155024a19228543490d953b5a04cc"
 
   url "https://github.com/kccarlos/olanzi/releases/download/v#{version}/Olanzi-Open-#{version}-arm64.dmg"
   name "Olanzi Open"
@@ -21,6 +21,7 @@ cask "olanzi-open" do
 
   zap trash: [
     "~/Library/Application Support/Olanzi",
+    "~/Library/Logs/Olanzi Open",
     "~/Library/Preferences/com.github.kccarlos.olanzi-open.plist",
   ]
 end
