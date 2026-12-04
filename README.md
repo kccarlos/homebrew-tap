@@ -8,6 +8,7 @@ Free, open-source apps by [kccarlos](https://github.com/kccarlos), installable w
 | [GitContext](https://github.com/kccarlos/gitcontext) | Package Git diffs and code into LLM-ready context, fully offline. | `brew install --cask kccarlos/tap/gitcontext` |
 | [sheepdog](https://github.com/kccarlos/herdr-sheepdog) | Manage coding agents running in herdr by voice, away from the screen. | `brew install kccarlos/tap/sheepdog` |
 | [Sheepdog.app](https://github.com/kccarlos/herdr-sheepdog) | The Mac menu-bar app for talking to sheepdog. | `brew install --cask kccarlos/tap/sheepdog-app` |
+| [Olanzi Open](https://github.com/kccarlos/olanzi) | Menu-bar driver and visual keymap editor for the Ulanzi Vibe Key (AU05). | `brew install --cask kccarlos/tap/olanzi-open` |
 
 Each cask and formula is updated automatically when its app publishes a new release, and
 installs the same build as that app's GitHub Releases page.
@@ -55,11 +56,27 @@ herdr plugin install kccarlos/herdr-sheepdog
 The iPhone companion app is in [TestFlight](https://testflight.apple.com/join/bjCaFYgK).
 Issues belong in the [sheepdog repository](https://github.com/kccarlos/herdr-sheepdog/issues).
 
+## Olanzi Open
+
+```sh
+brew install --cask kccarlos/tap/olanzi-open
+```
+
+[Olanzi Open](https://github.com/kccarlos/olanzi) is a native macOS driver for the Ulanzi
+Vibe Key (AU05): remap its three keys and knob, jump to apps, record macros, and see the
+device's status and battery in the menu bar. It is a community fork of
+[MrCroxx/olanzi](https://github.com/MrCroxx/olanzi) (MIT) and is not affiliated with Ulanzi.
+
+Requires a Mac with Apple silicon, macOS 14 or later, and the Vibe Key's USB receiver. On
+first launch, enable **Input Monitoring** and **Accessibility** for Olanzi Open, and quit
+Ulanzi Studio so the two don't compete for the device.
+Issues belong in the [Olanzi Open repository](https://github.com/kccarlos/olanzi/issues).
+
 ## Update and remove
 
 ```sh
-# KVoice and GitContext (casks)
-brew upgrade --cask kvoice                  # update (or: gitcontext)
+# KVoice, GitContext and Olanzi Open (casks)
+brew upgrade --cask kvoice                  # update (or: gitcontext, olanzi-open)
 brew uninstall --cask kvoice                # remove the app
 brew uninstall --zap --cask kvoice          # also remove its settings and data
 
