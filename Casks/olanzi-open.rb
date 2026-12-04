@@ -1,6 +1,6 @@
 cask "olanzi-open" do
-  version "0.1.3"
-  sha256 "0bba1071d8a94432ca2562d94e429a9f247155024a19228543490d953b5a04cc"
+  version "0.1.4"
+  sha256 "d42a6a2522163fd76638f3c490969f5d568ebf027de8c4bc0da6402da5bf527b"
 
   url "https://github.com/kccarlos/olanzi/releases/download/v#{version}/Olanzi-Open-#{version}-arm64.dmg"
   name "Olanzi Open"
