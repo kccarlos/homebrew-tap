@@ -1,6 +1,6 @@
 cask "kvoice" do
-  version "0.2.0"
-  sha256 "f2302cce18737eb361db703a06b11fe1d972c58171f67788b4bf092a2ff67871"
+  version "0.2.1"
+  sha256 "080de606ccc29671418a0fcdf714dff9fa410e40552a843dfc2aaef4c40847be"
 
   url "https://github.com/kccarlos/kvoice/releases/download/v#{version}/KVoice-#{version}.dmg"
   name "KVoice"
