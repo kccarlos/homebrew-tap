@@ -1,7 +1,7 @@
 # Homebrew formula template for kccarlos/homebrew-tap (Formula/sheepdog.rb).
 # Rendered by packaging/homebrew/render.sh from the release's checksums.txt
 # after the darwin tarball has been signed and notarized (the homebrew job
-# in .github/workflows/release.yml). The placeholders are v0.1.32 and the two
+# in .github/workflows/release.yml). The placeholders are v0.1.33 and the two
 # sha256 sums; Homebrew reads the version from the URL (an explicit
 # `version` fails `brew audit --strict` as redundant).
 class Sheepdog < Formula
@@ -11,15 +11,15 @@ class Sheepdog < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/kccarlos/herdr-sheepdog/releases/download/v0.1.32/sheepdog_v0.1.32_darwin_arm64.tar.gz"
-      sha256 "a133a44803198dc8da5f6db4ab195126aa38c524d79c84c5e19859b75c22fc5d"
+      url "https://github.com/kccarlos/herdr-sheepdog/releases/download/v0.1.33/sheepdog_v0.1.33_darwin_arm64.tar.gz"
+      sha256 "e42a5947a2d7e278b42ba92ec535ffd95e6f2eb1992a35c0bae8a7fee53f6afd"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/kccarlos/herdr-sheepdog/releases/download/v0.1.32/sheepdog_v0.1.32_linux_amd64.tar.gz"
-      sha256 "e5fcf3754378567cd5f0132391c2937941f31c9d8c5a47f1e14dd7b82125fd95"
+      url "https://github.com/kccarlos/herdr-sheepdog/releases/download/v0.1.33/sheepdog_v0.1.33_linux_amd64.tar.gz"
+      sha256 "3bfefd14e50cc1a54418cb5e09aea57f99c1a294319b4d58e9f64308ea01d5cb"
     end
   end
 
