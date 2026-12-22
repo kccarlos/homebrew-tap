@@ -2,14 +2,14 @@
 # Rendered by packaging/homebrew/render.sh --cask from the release's
 # checksums.txt after Sheepdog.app has been signed, notarized and stapled
 # (the homebrew job in .github/workflows/release.yml). The placeholders are
-# v0.1.39, 0.1.39 (the tag without its "v" and any pre-release suffix, what
+# v0.1.40, 0.1.40 (the tag without its "v" and any pre-release suffix, what
 # scripts/release-sign-app.sh puts in the zip's name) and the zip's sha256.
 # The token is sheepdog-app because the formula already is `sheepdog`.
 cask "sheepdog-app" do
-  version "0.1.39"
-  sha256 "a31ac0951eb51be2f72f32a180d3b9faba0a4522be8a278c8c875554bcebfa1d"
+  version "0.1.40"
+  sha256 "449d19163c920bfeca01316bffa3b5bff2a289d482a6fd24da3c4351c191e3b4"
 
-  url "https://github.com/kccarlos/herdr-sheepdog/releases/download/v0.1.39/Sheepdog-#{version}-macos.zip"
+  url "https://github.com/kccarlos/herdr-sheepdog/releases/download/v0.1.40/Sheepdog-#{version}-macos.zip"
   name "Sheepdog"
   desc "Menu-bar app for talking to your coding agents (the Mac client of sheepdog)"
   homepage "https://github.com/kccarlos/herdr-sheepdog"
